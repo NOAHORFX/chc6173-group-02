@@ -1,6 +1,6 @@
 # CHC6173 Group Project — Group 02
 
-Group coursework materials for CHC6173, including system diagrams for different users and roles.
+Group project materials for CHC6173, including system diagrams for different users and roles.
 
 ## Contents
 
